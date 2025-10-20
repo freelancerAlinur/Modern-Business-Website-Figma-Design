@@ -1,0 +1,567 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lemontree - Luxury Business Solutions</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#094127',secondary:'#FAB919'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<style>
+:where([class^="ri-"])::before { content: "\f3c2"; }
+body { font-family: 'Inter', sans-serif; }
+.hero-bg {
+background-image: url('https://readdy.ai/api/search-image?query=Luxury%20resort%20aerial%20view%20with%20lush%20green%20landscapes%2C%20modern%20architecture%2C%20peaceful%20atmosphere%2C%20families%20enjoying%20outdoor%20activities%2C%20warm%20golden%20hour%20lighting%2C%20professional%20drone%20photography%2C%20high-end%20hospitality%20setting%2C%20serene%20environment%20with%20trees%20and%20open%20spaces%2C%20contemporary%20design%20elements&width=1920&height=1080&seq=hero001&orientation=landscape');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+</style>
+</head>
+<body class="bg-white">
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
+<nav class="w-full px-6 lg:px-12 py-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center">
+<img src="https://static.readdy.ai/image/c455b5b118c102d8360300c7e8a11edb/42c66f8b5e7ab0c3de972428e79f912f.png" alt="Lemontree" class="h-10">
+</div>
+<div class="hidden lg:flex items-center space-x-8">
+<a href="#about" class="text-primary hover:text-secondary transition-colors duration-300 font-medium">About Us</a>
+<div class="relative group">
+<button class="flex items-center text-primary hover:text-secondary transition-colors duration-300 font-medium">
+Services
+<div class="w-4 h-4 flex items-center justify-center ml-1">
+<i class="ri-arrow-down-s-line text-sm"></i>
+</div>
+</button>
+<div class="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+<div class="py-3">
+<a href="#" class="block px-6 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary transition-colors">Consulting Services</a>
+<a href="#" class="block px-6 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary transition-colors">Digital Solutions</a>
+<a href="#" class="block px-6 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary transition-colors">Strategic Planning</a>
+<a href="#" class="block px-6 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary transition-colors">Business Development</a>
+</div>
+</div>
+</div>
+<div class="relative group">
+<button class="flex items-center text-primary hover:text-secondary transition-colors duration-300 font-medium">
+Industries
+<div class="w-4 h-4 flex items-center justify-center ml-1">
+<i class="ri-arrow-down-s-line text-sm"></i>
+</div>
+</button>
+<div class="absolute top-full left-0 mt-2 w-64 bg-white rounded-lg shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+<div class="py-3">
+<a href="#" class="block px-6 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary transition-colors">Hospitality & Tourism</a>
+<a href="#" class="block px-6 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary transition-colors">Real Estate</a>
+<a href="#" class="block px-6 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary transition-colors">Technology</a>
+<a href="#" class="block px-6 py-3 text-gray-700 hover:bg-gray-50 hover:text-primary transition-colors">Healthcare</a>
+</div>
+</div>
+</div>
+<a href="#careers" class="text-primary hover:text-secondary transition-colors duration-300 font-medium">Careers</a>
+<a href="#contact" class="text-primary hover:text-secondary transition-colors duration-300 font-medium">Contact Us</a>
+</div>
+<button class="lg:hidden w-8 h-8 flex items-center justify-center text-primary" id="mobile-menu-btn">
+<i class="ri-menu-line text-xl"></i>
+</button>
+</div>
+<div class="lg:hidden hidden mt-4 pb-4 border-t border-gray-100" id="mobile-menu">
+<div class="flex flex-col space-y-4 pt-4">
+<a href="#about" class="text-primary hover:text-secondary transition-colors duration-300 font-medium">About Us</a>
+<div>
+<button class="flex items-center text-primary hover:text-secondary transition-colors duration-300 font-medium w-full justify-between" id="mobile-services-btn">
+Services
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-arrow-down-s-line text-sm"></i>
+</div>
+</button>
+<div class="hidden mt-2 ml-4 space-y-2" id="mobile-services-menu">
+<a href="#" class="block text-gray-600 hover:text-primary transition-colors py-1">Consulting Services</a>
+<a href="#" class="block text-gray-600 hover:text-primary transition-colors py-1">Digital Solutions</a>
+<a href="#" class="block text-gray-600 hover:text-primary transition-colors py-1">Strategic Planning</a>
+<a href="#" class="block text-gray-600 hover:text-primary transition-colors py-1">Business Development</a>
+</div>
+</div>
+<div>
+<button class="flex items-center text-primary hover:text-secondary transition-colors duration-300 font-medium w-full justify-between" id="mobile-industries-btn">
+Industries
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-arrow-down-s-line text-sm"></i>
+</div>
+</button>
+<div class="hidden mt-2 ml-4 space-y-2" id="mobile-industries-menu">
+<a href="#" class="block text-gray-600 hover:text-primary transition-colors py-1">Hospitality & Tourism</a>
+<a href="#" class="block text-gray-600 hover:text-primary transition-colors py-1">Real Estate</a>
+<a href="#" class="block text-gray-600 hover:text-primary transition-colors py-1">Technology</a>
+<a href="#" class="block text-gray-600 hover:text-primary transition-colors py-1">Healthcare</a>
+</div>
+</div>
+<a href="#careers" class="text-primary hover:text-secondary transition-colors duration-300 font-medium">Careers</a>
+<a href="#contact" class="text-primary hover:text-secondary transition-colors duration-300 font-medium">Contact Us</a>
+</div>
+</div>
+</nav>
+</header>
+<section class="hero-bg min-h-screen flex items-center relative">
+<div class="absolute inset-0 bg-black/20"></div>
+<div class="relative z-10 w-full px-6 lg:px-12">
+<div class="max-w-7xl mx-auto">
+<div class="max-w-2xl">
+<h1 class="text-5xl lg:text-7xl font-light text-white mb-6 leading-tight">
+Elevating Business
+<span class="block font-medium">Through Excellence</span>
+</h1>
+<p class="text-xl text-white/90 mb-8 leading-relaxed">
+We create transformative business solutions that foster community, drive growth, and build lasting relationships across industries.
+</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-secondary text-primary px-8 py-4 !rounded-button font-semibold hover:bg-secondary/90 transition-colors whitespace-nowrap">
+Discover Our Services
+</button>
+<button class="border-2 border-white text-white px-8 py-4 !rounded-button font-semibold hover:bg-white hover:text-primary transition-colors whitespace-nowrap">
+Get In Touch
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="about" class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-4xl lg:text-5xl font-light text-primary mb-6">
+Building Communities,
+<span class="block font-medium">Creating Value</span>
+</h2>
+<p class="text-lg text-gray-600 mb-6 leading-relaxed">
+At Lemontree, we believe that exceptional business outcomes stem from authentic relationships and community-centered approaches. Our team of dedicated professionals works alongside families, businesses, and organizations to create sustainable growth and meaningful impact.
+</p>
+<p class="text-lg text-gray-600 mb-8 leading-relaxed">
+With decades of combined experience across multiple industries, we bring a unique perspective that values both innovation and tradition, ensuring every solution we deliver reflects our commitment to excellence and care.
+</p>
+<button class="bg-primary text-white px-8 py-4 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">
+Learn More About Us
+</button>
+</div>
+<div class="relative">
+<img src="https://readdy.ai/api/search-image?query=Professional%20diverse%20team%20meeting%20in%20modern%20bright%20office%20space%2C%20families%20and%20employees%20collaborating%2C%20warm%20natural%20lighting%2C%20contemporary%20workspace%20design%2C%20people%20of%20different%20ages%20working%20together%2C%20inclusive%20corporate%20environment%2C%20authentic%20business%20photography&width=600&height=700&seq=about001&orientation=portrait"
+alt="Our Team"
+class="w-full h-full object-cover object-top rounded-2xl shadow-2xl">
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center mb-16">
+<h2 class="text-4xl lg:text-5xl font-light text-primary mb-6">Our Services</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Comprehensive solutions designed to elevate your business and strengthen community connections
+</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow group">
+<div class="w-16 h-16 flex items-center justify-center bg-secondary/10 rounded-xl mb-6 group-hover:bg-secondary/20 transition-colors">
+<i class="ri-lightbulb-line text-2xl text-secondary"></i>
+</div>
+<h3 class="text-xl font-semibold text-primary mb-4">Strategic Consulting</h3>
+<p class="text-gray-600 leading-relaxed">
+Expert guidance to navigate complex business challenges and identify growth opportunities.
+</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow group">
+<div class="w-16 h-16 flex items-center justify-center bg-secondary/10 rounded-xl mb-6 group-hover:bg-secondary/20 transition-colors">
+<i class="ri-computer-line text-2xl text-secondary"></i>
+</div>
+<h3 class="text-xl font-semibold text-primary mb-4">Digital Solutions</h3>
+<p class="text-gray-600 leading-relaxed">
+Innovative technology implementations that streamline operations and enhance customer experiences.
+</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow group">
+<div class="w-16 h-16 flex items-center justify-center bg-secondary/10 rounded-xl mb-6 group-hover:bg-secondary/20 transition-colors">
+<i class="ri-team-line text-2xl text-secondary"></i>
+</div>
+<h3 class="text-xl font-semibold text-primary mb-4">Community Development</h3>
+<p class="text-gray-600 leading-relaxed">
+Building stronger communities through collaborative programs and sustainable initiatives.
+</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow group">
+<div class="w-16 h-16 flex items-center justify-center bg-secondary/10 rounded-xl mb-6 group-hover:bg-secondary/20 transition-colors">
+<i class="ri-line-chart-line text-2xl text-secondary"></i>
+</div>
+<h3 class="text-xl font-semibold text-primary mb-4">Growth Strategy</h3>
+<p class="text-gray-600 leading-relaxed">
+Comprehensive planning and execution support to accelerate sustainable business growth.
+</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="text-center mb-16">
+<h2 class="text-4xl lg:text-5xl font-light text-primary mb-6">Industries We Serve</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">
+Bringing specialized expertise and community-focused solutions across diverse sectors
+</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="relative group overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=Luxury%20hotel%20resort%20lobby%20with%20families%20checking%20in%2C%20elegant%20modern%20interior%20design%2C%20warm%20hospitality%20atmosphere%2C%20professional%20staff%20helping%20guests%2C%20high-end%20tourism%20facility%2C%20welcoming%20environment%20with%20natural%20lighting&width=400&height=300&seq=industry001&orientation=landscape"
+alt="Hospitality & Tourism"
+class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<h3 class="text-xl font-semibold mb-2">Hospitality & Tourism</h3>
+<p class="text-sm opacity-90">Creating memorable experiences for travelers and communities</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=Modern%20real%20estate%20development%20with%20families%20viewing%20new%20homes%2C%20contemporary%20architecture%2C%20green%20spaces%2C%20community%20planning%2C%20residential%20neighborhood%20with%20children%20playing%2C%20sustainable%20urban%20design&width=400&height=300&seq=industry002&orientation=landscape"
+alt="Real Estate Development"
+class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<h3 class="text-xl font-semibold mb-2">Real Estate Development</h3>
+<p class="text-sm opacity-90">Building sustainable communities for future generations</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=Technology%20startup%20office%20with%20diverse%20team%20collaborating%2C%20modern%20workspace%20with%20families%20visiting%2C%20innovative%20tech%20environment%2C%20people%20working%20on%20computers%2C%20contemporary%20office%20design%20with%20natural%20elements&width=400&height=300&seq=industry003&orientation=landscape"
+alt="Technology Innovation"
+class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<h3 class="text-xl font-semibold mb-2">Technology Innovation</h3>
+<p class="text-sm opacity-90">Driving digital transformation with human-centered design</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=Healthcare%20facility%20with%20families%20and%20medical%20staff%2C%20modern%20medical%20center%2C%20caring%20healthcare%20professionals%20with%20patients%2C%20children%20and%20elderly%20receiving%20care%2C%20community%20health%20services%2C%20bright%20medical%20environment&width=400&height=300&seq=industry004&orientation=landscape"
+alt="Healthcare Services"
+class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<h3 class="text-xl font-semibold mb-2">Healthcare Services</h3>
+<p class="text-sm opacity-90">Enhancing community wellness and care delivery</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=Financial%20services%20office%20with%20advisors%20helping%20families%2C%20professional%20consultation%20meeting%2C%20modern%20banking%20environment%2C%20financial%20planning%20session%20with%20diverse%20clients%2C%20trustworthy%20financial%20professionals&width=400&height=300&seq=industry005&orientation=landscape"
+alt="Financial Services"
+class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<h3 class="text-xl font-semibold mb-2">Financial Services</h3>
+<p class="text-sm opacity-90">Building financial security for individuals and businesses</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
+<img src="https://readdy.ai/api/search-image?query=Educational%20institution%20with%20teachers%2C%20students%20and%20families%2C%20modern%20learning%20environment%2C%20children%20in%20classrooms%2C%20educational%20community%20gathering%2C%20innovative%20school%20facility%20with%20natural%20lighting&width=400&height=300&seq=industry006&orientation=landscape"
+alt="Education & Training"
+class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<h3 class="text-xl font-semibold mb-2">Education & Training</h3>
+<p class="text-sm opacity-90">Empowering learning and development for all ages</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="careers" class="py-24 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-4xl lg:text-5xl font-light text-primary mb-6">
+Join Our
+<span class="block font-medium">Growing Family</span>
+</h2>
+<p class="text-lg text-gray-600 mb-6 leading-relaxed">
+At Lemontree, we're more than colleagues – we're a community united by shared values of excellence, care, and growth. We believe that when our team thrives, our clients and communities flourish.
+</p>
+<p class="text-lg text-gray-600 mb-8 leading-relaxed">
+Discover opportunities to make a meaningful impact while advancing your career in an environment that values work-life balance, continuous learning, and authentic relationships.
+</p>
+<div class="space-y-4 mb-8">
+<div class="flex items-center">
+<div class="w-6 h-6 flex items-center justify-center bg-secondary rounded-full mr-3">
+<i class="ri-check-line text-primary text-sm"></i>
+</div>
+<span class="text-gray-700">Comprehensive benefits and wellness programs</span>
+</div>
+<div class="flex items-center">
+<div class="w-6 h-6 flex items-center justify-center bg-secondary rounded-full mr-3">
+<i class="ri-check-line text-primary text-sm"></i>
+</div>
+<span class="text-gray-700">Professional development and growth opportunities</span>
+</div>
+<div class="flex items-center">
+<div class="w-6 h-6 flex items-center justify-center bg-secondary rounded-full mr-3">
+<i class="ri-check-line text-primary text-sm"></i>
+</div>
+<span class="text-gray-700">Flexible work arrangements and family support</span>
+</div>
+<div class="flex items-center">
+<div class="w-6 h-6 flex items-center justify-center bg-secondary rounded-full mr-3">
+<i class="ri-check-line text-primary text-sm"></i>
+</div>
+<span class="text-gray-700">Collaborative and inclusive work environment</span>
+</div>
+</div>
+<button class="bg-primary text-white px-8 py-4 !rounded-button font-semibold hover:bg-primary/90 transition-colors whitespace-nowrap">
+View Open Positions
+</button>
+</div>
+<div class="relative">
+<img src="https://readdy.ai/api/search-image?query=Happy%20diverse%20employees%20in%20modern%20office%20celebrating%20success%2C%20team%20members%20with%20their%20families%20at%20company%20event%2C%20children%20playing%20in%20background%2C%20inclusive%20workplace%20culture%2C%20natural%20lighting%2C%20authentic%20corporate%20lifestyle%20photography&width=600&height=700&seq=careers001&orientation=portrait"
+alt="Our Team Culture"
+class="w-full h-full object-cover object-top rounded-2xl shadow-2xl">
+</div>
+</div>
+</div>
+</section>
+<section id="contact" class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid lg:grid-cols-2 gap-16">
+<div>
+<h2 class="text-4xl lg:text-5xl font-light text-primary mb-6">
+Let's Start a
+<span class="block font-medium">Conversation</span>
+</h2>
+<p class="text-lg text-gray-600 mb-8 leading-relaxed">
+Ready to explore how Lemontree can help elevate your business and strengthen your community connections? We'd love to hear from you and discuss how we can work together to achieve your goals.
+</p>
+<div class="space-y-6">
+<div class="flex items-start">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-xl mr-4 flex-shrink-0">
+<i class="ri-map-pin-line text-xl text-secondary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-primary mb-1">Our Office</h4>
+<p class="text-gray-600">
+1234 Business Boulevard<br>
+Suite 500, Downtown District<br>
+Metropolitan City, MC 12345
+</p>
+</div>
+</div>
+<div class="flex items-start">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-xl mr-4 flex-shrink-0">
+<i class="ri-phone-line text-xl text-secondary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-primary mb-1">Phone</h4>
+<p class="text-gray-600">+1 (555) 123-4567</p>
+</div>
+</div>
+<div class="flex items-start">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-xl mr-4 flex-shrink-0">
+<i class="ri-mail-line text-xl text-secondary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-primary mb-1">Email</h4>
+<p class="text-gray-600">hello@lemontree.com</p>
+</div>
+</div>
+<div class="flex items-start">
+<div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-xl mr-4 flex-shrink-0">
+<i class="ri-time-line text-xl text-secondary"></i>
+</div>
+<div>
+<h4 class="font-semibold text-primary mb-1">Business Hours</h4>
+<p class="text-gray-600">
+Monday - Friday: 9:00 AM - 6:00 PM<br>
+Saturday: 10:00 AM - 4:00 PM
+</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 p-8 rounded-2xl">
+<form class="space-y-6">
+<div class="grid md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent outline-none transition-colors text-sm" placeholder="Enter your first name">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+<input type="text" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent outline-none transition-colors text-sm" placeholder="Enter your last name">
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+<input type="email" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent outline-none transition-colors text-sm" placeholder="Enter your email">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+<input type="tel" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent outline-none transition-colors text-sm" placeholder="Enter your phone number">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Service Interest</label>
+<div class="relative">
+<button type="button" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent outline-none transition-colors text-sm text-left bg-white flex items-center justify-between" id="service-select">
+<span class="text-gray-500">Select a service</span>
+<div class="w-4 h-4 flex items-center justify-center">
+<i class="ri-arrow-down-s-line text-sm"></i>
+</div>
+</button>
+<div class="absolute top-full left-0 right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-lg hidden z-10" id="service-options">
+<div class="py-2">
+<div class="px-4 py-2 hover:bg-gray-50 cursor-pointer text-sm" data-value="consulting">Strategic Consulting</div>
+<div class="px-4 py-2 hover:bg-gray-50 cursor-pointer text-sm" data-value="digital">Digital Solutions</div>
+<div class="px-4 py-2 hover:bg-gray-50 cursor-pointer text-sm" data-value="community">Community Development</div>
+<div class="px-4 py-2 hover:bg-gray-50 cursor-pointer text-sm" data-value="growth">Growth Strategy</div>
+</div>
+</div>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+<textarea rows="4" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent outline-none transition-colors text-sm resize-none" placeholder="Tell us about your project or how we can help you"></textarea>
+</div>
+<button type="submit" class="w-full bg-secondary text-primary px-8 py-4 !rounded-button font-semibold hover:bg-secondary/90 transition-colors whitespace-nowrap">
+Send Message
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-primary text-white py-16">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid lg:grid-cols-4 gap-8 mb-12">
+<div class="lg:col-span-2">
+<div class="flex items-center mb-4">
+<img src="https://static.readdy.ai/image/c455b5b118c102d8360300c7e8a11edb/42c66f8b5e7ab0c3de972428e79f912f.png" alt="Lemontree" class="h-12">
+</div>
+<p class="text-white/80 mb-6 leading-relaxed max-w-md">
+Elevating businesses and building stronger communities through innovative solutions and authentic relationships.
+</p>
+<div class="flex space-x-4">
+<div class="w-10 h-10 flex items-center justify-center bg-white/10 rounded-lg hover:bg-white/20 transition-colors cursor-pointer">
+<i class="ri-linkedin-fill text-lg"></i>
+</div>
+<div class="w-10 h-10 flex items-center justify-center bg-white/10 rounded-lg hover:bg-white/20 transition-colors cursor-pointer">
+<i class="ri-twitter-fill text-lg"></i>
+</div>
+<div class="w-10 h-10 flex items-center justify-center bg-white/10 rounded-lg hover:bg-white/20 transition-colors cursor-pointer">
+<i class="ri-facebook-fill text-lg"></i>
+</div>
+<div class="w-10 h-10 flex items-center justify-center bg-white/10 rounded-lg hover:bg-white/20 transition-colors cursor-pointer">
+<i class="ri-instagram-fill text-lg"></i>
+</div>
+</div>
+</div>
+<div>
+<h4 class="font-semibold text-lg mb-4">Services</h4>
+<ul class="space-y-2">
+<li><a href="#" class="text-white/80 hover:text-secondary transition-colors">Strategic Consulting</a></li>
+<li><a href="#" class="text-white/80 hover:text-secondary transition-colors">Digital Solutions</a></li>
+<li><a href="#" class="text-white/80 hover:text-secondary transition-colors">Community Development</a></li>
+<li><a href="#" class="text-white/80 hover:text-secondary transition-colors">Growth Strategy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold text-lg mb-4">Company</h4>
+<ul class="space-y-2">
+<li><a href="#about" class="text-white/80 hover:text-secondary transition-colors">About Us</a></li>
+<li><a href="#careers" class="text-white/80 hover:text-secondary transition-colors">Careers</a></li>
+<li><a href="#contact" class="text-white/80 hover:text-secondary transition-colors">Contact</a></li>
+<li><a href="#" class="text-white/80 hover:text-secondary transition-colors">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center">
+<p class="text-white/60 text-sm">© 2024 Lemontree. All rights reserved.</p>
+<p class="text-white/60 text-sm mt-2 md:mt-0">Building communities, creating value since 2010</p>
+</div>
+</div>
+</footer>
+<script id="mobile-navigation">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+const mobileServicesBtn = document.getElementById('mobile-services-btn');
+const mobileServicesMenu = document.getElementById('mobile-services-menu');
+const mobileIndustriesBtn = document.getElementById('mobile-industries-btn');
+const mobileIndustriesMenu = document.getElementById('mobile-industries-menu');
+mobileMenuBtn.addEventListener('click', function() {
+mobileMenu.classList.toggle('hidden');
+});
+mobileServicesBtn.addEventListener('click', function() {
+mobileServicesMenu.classList.toggle('hidden');
+});
+mobileIndustriesBtn.addEventListener('click', function() {
+mobileIndustriesMenu.classList.toggle('hidden');
+});
+});
+</script>
+<script id="contact-form-select">
+document.addEventListener('DOMContentLoaded', function() {
+const serviceSelect = document.getElementById('service-select');
+const serviceOptions = document.getElementById('service-options');
+const serviceSelectSpan = serviceSelect.querySelector('span');
+serviceSelect.addEventListener('click', function() {
+serviceOptions.classList.toggle('hidden');
+});
+document.addEventListener('click', function(e) {
+if (!serviceSelect.contains(e.target) && !serviceOptions.contains(e.target)) {
+serviceOptions.classList.add('hidden');
+}
+});
+serviceOptions.addEventListener('click', function(e) {
+if (e.target.hasAttribute('data-value')) {
+serviceSelectSpan.textContent = e.target.textContent;
+serviceSelectSpan.classList.remove('text-gray-500');
+serviceSelectSpan.classList.add('text-gray-900');
+serviceOptions.classList.add('hidden');
+}
+});
+});
+</script>
+<script id="smooth-scrolling">
+document.addEventListener('DOMContentLoaded', function() {
+const links = document.querySelectorAll('a[href^="#"]');
+links.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+const targetElement = document.querySelector(targetId);
+if (targetElement) {
+const offsetTop = targetElement.offsetTop - 80;
+window.scrollTo({
+top: offsetTop,
+behavior: 'smooth'
+});
+}
+});
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'h2Xaky_DffH16U1KPnLGVA';
+    window.host = 
+</script>
+</body>
+</html>
